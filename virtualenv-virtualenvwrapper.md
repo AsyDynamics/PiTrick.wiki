@@ -1,4 +1,4 @@
-
+Install and configure:<br>
 `sudo apt-get install virtualenv` <br>
 `sudo apt install virtualenvwrapper`<br>
 `echo "source /usr/share/virtualenvwrapper/virtualenvwrapper.sh" >> ~/.bashrc`<br>
@@ -8,10 +8,12 @@
 `echo "export PIP_VIRTUALENV_BASE=$WORKON_HOME" >> ~/.bashrc`<br>
 `source ~/.bashrc`<br>
 
-
+Usage:<br>
 `mkvirtualenv -p python2.7 test`<br>
 `workon test`<br>
 `deactivate`<br>
 `rmvirtualenv test`<br>
 
+In sublime:<br>
+ctrl+shift+p -> virtualenv activae -> choose the one<br>
 check: https://askubuntu.com/a/244642
