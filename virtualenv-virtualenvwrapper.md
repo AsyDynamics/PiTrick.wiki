@@ -10,6 +10,8 @@ Install and configure:<br>
 
 Usage:<br>
 `mkvirtualenv -p python2.7 test`<br>
+if it shows the path to python does not exist, try speicify it
+`mkvirtualenv --python=/usr/bin/python*`
 `workon test`<br>
 `deactivate`<br>
 `rmvirtualenv test`<br>
