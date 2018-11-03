@@ -6,9 +6,9 @@ The Intel Atom Processor Audio Controller chtmax98090 works natively under Linux
 
 To make audio works you can use plbossart’s Alsa Use Case Manager configuration:
 
-`git clone https://github.com/plbossart/UCM.git`
-`sudo cp -rv UCM/chtmax98090 /usr/share/alsa/ucm`
-`alsactl kill quit`
-`alsactl init`
-`pulseaudio --kill`
-`pulseaudio --start`
+`git clone https://github.com/plbossart/UCM.git` <br>
+`sudo cp -rv UCM/chtmax98090 /usr/share/alsa/ucm` <br>
+`alsactl kill quit` <br>
+`alsactl init` <br>
+`pulseaudio --kill` <br>
+`pulseaudio --start` <br>
