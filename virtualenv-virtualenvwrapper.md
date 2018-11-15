@@ -1,6 +1,5 @@
 Install and configure:<br>
-`sudo apt-get install virtualenv` <br>
-`sudo apt install virtualenvwrapper`<br>
+`sudo apt install virtualenv virtualenvwrapper` <br>
 `echo "source /usr/share/virtualenvwrapper/virtualenvwrapper.sh" >> ~/.bashrc`<br>
 `export WORKON_HOME=~/.virtualenvs`<br>
 `mkdir $WORKON_HOME`<br>
