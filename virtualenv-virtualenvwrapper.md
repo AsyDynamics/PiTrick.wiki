@@ -18,3 +18,20 @@ if it shows the path to python does not exist, try speicify it: <br>
 In sublime:<br>
 ctrl+shift+p -> virtualenv activae -> choose the one<br>
 check: https://askubuntu.com/a/244642
+
+Or, use pip to install virtualenv etc:<br>
+`pip install virtualenv virtualenvwrapper`<br>
+`mkvirtualenv myenv`<br>
+`mkvirtualenv -p /usr/local/bin/python3.5 py35`<br>
+and the `mkproject` command will create a developing directory as well:<br>
+`mkproject myproject`<br>
+To work on certain env:<br>
+`workon myenv`<br>
+and to exit:<br>
+`deactivate`<br>
+
+other tips, check [here](https://howchoo.com/g/nwewzjmzmjc/a-guide-to-python-virtual-environments-with-virtualenvwrapper)<br>
+`lsvirtualenv`<br>
+`rmvirtualenv myenv`<br>
+`lssitepackages`<br>
+`wipeenv`
